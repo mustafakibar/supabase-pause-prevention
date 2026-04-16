@@ -1,5 +1,10 @@
 .trigger
 
-/node_modules
+node_modules/
 
+.env
+.env.local
 .env*.local
+.idea/
+.vscode/
+.DS_Store
