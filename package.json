@@ -6,6 +6,7 @@
     "env-var": "^7.5.0"
   },
   "devDependencies": {
-    "@trigger.dev/build": "^3.3.17"
+    "@trigger.dev/build": "^3.3.17",
+    "prettier": "^3.8.3"
   }
 }

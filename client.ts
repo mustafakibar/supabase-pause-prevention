@@ -13,9 +13,7 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 const parsePostgrestError = (error: PostgrestError) => {
   return `Name: ${error.name ?? 'N/A'} Message: ${
     error.message ?? 'N/A'
-  } Details: ${error.details ?? 'N/A'} Code: ${error.code ?? 'N/A'} Cause: ${
-    error.cause ?? 'N/A'
-  }`;
+  } Details: ${error.details ?? 'N/A'} Code: ${error.code ?? 'N/A'} Cause: ${error.cause ?? 'N/A'}`;
 };
 
 const checkIfColumnSizeIsExceeded = async () => {
@@ -45,10 +43,7 @@ const countRows = async () => {
 };
 
 const deleteRows = async () => {
-  const { error } = await supabase
-    .from(SUPABASE_TABLE_NAME)
-    .delete()
-    .not('id', 'eq', '0');
+  const { error } = await supabase.from(SUPABASE_TABLE_NAME).delete().not('id', 'eq', '0');
 
   if (error) {
     return { error: parsePostgrestError(error) };

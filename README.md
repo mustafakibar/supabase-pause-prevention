@@ -16,18 +16,18 @@ Supabase Pause Prevention utilizes [Trigger.dev](https://trigger.dev) to ensure 
 
 2. **Navigate to the Project Directory**
 
-    ```bash
-    cd supabase-pause-prevention
-    ```
+   ```bash
+   cd supabase-pause-prevention
+   ```
 
 3. **Install Dependencies**
 
-    ```bash
-    npm install
-    pnpm install
-    bun install
-    yarn install
-    ```
+   ```bash
+   npm install
+   pnpm install
+   bun install
+   yarn install
+   ```
 
 ## Configuration
 
